@@ -1,0 +1,299 @@
+.Title {
+    text-align: center;
+    font-family: Arial, Helvetica, sans-serif;
+    font-style: italic;
+    color: #8B0000;
+
+}
+
+.BSU {
+    position: absolute;
+    right: 30px;      /* adjust spacing from the right side */
+    top: 10px;        /* adjust vertical position */
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* GLOBAL */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #FFF8E7; /* cream */
+    color: #333333;
+    margin: 0%;
+}
+
+
+
+input {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #B22222; /* muted red */
+    border-radius: 4px;
+}
+
+button {
+    width: 100%;
+    padding: 10px;
+    background: #8B0000; /* dark red */
+    color: white;
+    border: none;
+    border-radius: 4px;
+}
+
+button:hover {
+    background: #B22222; /* lighter red */
+}
+
+/* HOME PAGE LAYOUT */
+.container {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.section {
+    width: 48%;
+    background: white;
+    padding: 15px;
+    border: 2px solid #8B0000; /* dark red border */
+    border-radius: 8px;
+}
+
+.section h2 {
+    color: #8B0000; /* section title color */
+}
+
+.featured {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    background: #F2C94C; /* gold highlight */
+    padding: 10px;
+    border-radius: 8px;
+
+   
+}
+
+.featured img {
+    width: 120px;
+    height: 120px;
+    background: #FFF8E7;
+    margin-right: 15px;
+    border-radius: 6px;
+}
+
+/* BOXES */
+.box-row {
+    display: flex;
+    justify-content: space-between;
+}
+
+.box {
+    width: 30%;
+    background: #ffffff;
+    padding: 10px;
+    border: 1px solid #8B0000;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.box img {
+    width: 100%;
+    height: 80px;
+    background: #F2C94C; /* gold box placeholder */
+    border-radius: 5px;
+}
+
+/* NAVIGATION BUTTONS */
+.nav-buttons {
+    margin-bottom: 20px;
+}
+
+.nav-btn {
+    background: #8B0000; /* dark red */
+    color: white;
+    padding: 10px 20px;
+    margin-right: 10px;
+    text-decoration: none;
+    border-radius: 5px;
+    border: 2px solid #F2C94C; /* gold border */
+}
+
+.nav-btn:hover {
+    background: #B22222; /* lighter red */
+}
+
+.Footer {
+   color: #8B0000;
+}
+
+/* Footer Layout */
+.site-footer {
+  background: #111;
+  color: #eee;
+  padding: 10px 0;
+  font-family: Arial, sans-serif;
+}
+
+.footer-container {
+  max-width: 1000px;
+  margin: auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  padding: 0 20px;
+}
+
+/* Columns */
+.footer-col {
+  flex: 1;
+  min-width: 200px;
+}
+
+.footer-col h3 {
+  margin-bottom: 15px;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  line-height: 1.8;
+}
+
+.footer-col ul li a {
+  color: #eee;
+  text-decoration: none;
+}
+
+.footer-col ul li a:hover {
+  color: #00aaff;
+}
+
+/* Footer Bottom */
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  font-size: 14px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+.Itallic {
+    font-style: italic;
+    color: #F2C94C;
+}
+
+.voter-content {
+     text-align: justify;
+     margin: 5%;
+     
+     
+}
+
+.BASIC_CIVIC {
+   text-align: justify; 
+   margin: 5%;
+   text-indent: 40px;
+}
+
+.STEPS {
+    margin-left: 40px;     /* moves the steps to the right */
+    text-align: justify;   /* aligns the text evenly */
+    max-width: 90%;        /* keeps text neat */
+    margin: 5%;
+}
+
+.STEPS p {
+    margin: 10% 5;         /* spacing between steps */
+}
+
+
+
+.V_Title {
+    text-align: center;
+    font-style: italic;
+    color: #b01a1a;
+}
+
+.V_Page {
+    
+    background-image: url(../IMAGE/BG_VOTERS_EDUC.jpg);
+     background-size: cover;
+     background-position: center;
+     background-repeat: no-repeat;
+     height: 100vh;
+     margin: 0;
+}
+
+.STP {
+    margin: 5%;
+}
+
+.YOUTH {
+    text-align: center;
+    font-style: italic;
+    color: #8B0000;
+}
+
+.YOUTH_CONTENT {
+    margin: 5%;
+    text-align: justify;
+}
+
+.ABOUT {
+    margin: 3%;
+    font-size: larger;
+    margin-right: 4%;
+}
+
+.header {
+    margin: 3%;
+    font-style: italic;
+    color: #8B0000;
+}
+
+.three-columns {
+    margin: 5%;
+    display: flex;
+    justify-content: flex-start;
+    gap: 80px; /* space between each section column */
+    align-items: flex-start;
+    margin-top: 20px;
+}
+
+.col {
+    width: 350px; /* width of each column — adjust if needed */
+}
+
+.col h2 {
+    margin-top: 50px;
+    margin-bottom: 10px;
+}
+
+.col p {
+    margin: 0;
+}
+
+.YOTH {
+    text-indent: 40px;
+}
+
+.V {
+    text-indent: 40px;
+}
+
+.B-Title {
+    text-align: justify; 
+   margin: 5%;
+}
